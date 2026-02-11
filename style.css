@@ -6,4 +6,42 @@
 
 body {
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+/* Button  General Styles */
+button {
+  background-color: #c22c28;
+  color: white;
+}
+
+/* Navigation Styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+
+nav {
+  height: 80vh;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.logo {
+  width: 100px;
+}
+
+.nav-btn {
+  font-size: 14px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
 }

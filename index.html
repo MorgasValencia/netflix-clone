@@ -4,17 +4,39 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./style.css" />
-    <title>Netflix Clone</title>
+    <title>Netflix SA Clone</title>
   </head>
   <body>
     <!-- NAVIGATION -->
-    <!-- Logo Section  -->
-    <header>
-      <nav class="navbar">
-        <img src="./assets/Netflix.svg" alt="" />
-        <a href="https://www.netflix.com/gb/login" target="_blank">Sign Up</a>
-      </nav>
-    </header>
+    <nav class="navbar">
+      <section class="header">
+        <!-- Logo Section  -->
+        <img src="./assets/Netflix.svg" alt="" class="logo" />
+
+        <!-- Sign in Button Link  -->
+        <button class="nav-btn">Sign Up</button>
+      </section>
+
+      <!-- HERO SECTION  -->
+      <section class="hero">
+        <h1>
+          Unlimited movies, TV <br />
+          shows, and more
+        </h1>
+        <h3>Starts at R 59. Cancel anytime.</h3>
+
+        <p>
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+        <!-- Get Started Form  -->
+        <section class="sign-up-form">
+          <form action="sign-up">
+            <input type="text" id="email" placeholder="Email address" />
+            <button type="button">Get Started ></button>
+          </form>
+        </section>
+      </section>
+    </nav>
 
     <main></main>
     <footer></footer>
