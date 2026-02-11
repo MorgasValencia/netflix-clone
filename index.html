@@ -8,35 +8,27 @@
   </head>
   <body>
     <!-- NAVIGATION -->
-    <nav class="navbar">
-      <section class="header">
-        <!-- Logo Section  -->
-        <img src="./assets/Netflix.svg" alt="" class="logo" />
-
-        <!-- Sign in Button Link  -->
+    <header class="hero-wrapper">
+      <nav class="navbar">
+        <img src="./assets/Netflix.svg" alt="Netflix logo" class="logo" />
         <button class="nav-btn">Sign Up</button>
-      </section>
-
+      </nav>
       <!-- HERO SECTION  -->
-      <section class="hero">
-        <h1>
+      <div class="hero-container">
+        <h1 class="hero-title">
           Unlimited movies, TV <br />
           shows, and more
         </h1>
-        <h3>Starts at R 59. Cancel anytime.</h3>
-
-        <p>
+        <h3 class="hero-subtitle">Starts at R 59. Cancel anytime.</h3>
+      </div>
+      <form action="sign-up-form">
+        <p class="form-cta">
           Ready to watch? Enter your email to create or restart your membership.
         </p>
-        <!-- Get Started Form  -->
-        <section class="sign-up-form">
-          <form action="sign-up">
-            <input type="text" id="email" placeholder="Email address" />
-            <button type="button">Get Started ></button>
-          </form>
-        </section>
-      </section>
-    </nav>
+        <input type="text" id="email" placeholder="Email address" />
+        <button class="form-btn">Get Started ></button>
+      </form>
+    </header>
 
     <main></main>
     <footer></footer>
