@@ -15,8 +15,9 @@ body {
 button {
   background-color: #c22c28;
   color: white;
+  font-weight: bold;
   border: 0;
-  outline: 0;
+  border-radius: 4px;
   cursor: pointer;
 }
 
@@ -38,7 +39,7 @@ nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 0;
+  padding: 20px 40px;
 }
 
 .logo {
@@ -50,26 +51,25 @@ nav {
   border: 0;
   background: #c22c28;
   padding: 8px 20px;
-  font-size: 12px;
   border-radius: 4px;
 }
 
 /* Hero items styling  */
-
 .hero-content {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  margin-top: 100px;
+  flex-direction: column;
+  padding: 20px;
 }
 
 .hero-content h1 {
   font-size: 60px;
-  line-height: 70px;
   font-weight: 600;
-  max-width: 650px;
+  line-height: 70px;
+  margin-bottom: 20px;
 }
 
 .hero-content h3 {
@@ -78,6 +78,7 @@ nav {
   margin-bottom: 20px;
 }
 
+/* Email Sign Up Styling  */
 .email-signup {
   background: white;
   border-radius: 4px;
@@ -91,10 +92,24 @@ nav {
   flex: 1;
   margin-left: 20px;
   border: 0;
-  outline: 0;
 }
 
 .email-signup button {
   font-size: 16px;
   padding: 15px 30px;
 }
+
+
+
+/* .hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  margin-top: 100px;
+/* } 
+
+
+
+
