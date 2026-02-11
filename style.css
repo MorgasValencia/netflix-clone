@@ -5,7 +5,7 @@
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Open-sans", sans-serif;
   font-size: 14px;
 }
 
@@ -14,20 +14,21 @@ button {
   background-color: #c22c28;
   color: white;
 }
-
+/* Banner Section  */
 .hero-wrapper {
+  background-image: url(./assets/Netflix-hero.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
   height: 100vh;
 }
 
 /* Navigation Styling */
 .navbar {
-  height: 45px;
-  margin: 0 45px;
-  padding-top: 45px;
+  padding: 80px 32px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  height: 20%;
 }
 
 .logo {
