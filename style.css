@@ -7,37 +7,94 @@
 body {
   font-family: "Open-sans", sans-serif;
   font-size: 14px;
+  background: black;
+  color: white;
 }
 
 /* Button  General Styles */
 button {
   background-color: #c22c28;
   color: white;
-}
-/* Banner Section  */
-.hero-wrapper {
-  background-image: url(./assets/Netflix-hero.jpg);
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  height: 100vh;
+  border: 0;
+  outline: 0;
+  cursor: pointer;
 }
 
-/* Navigation Styling */
-.navbar {
-  padding: 80px 32px;
+/* Hero banner styling */
+.header {
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url(./assets/Netflix-hero.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 10px 8%;
+  position: relative;
+}
+
+/* Navigation menu style (logo and button) */
+
+nav {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
 }
 
 .logo {
-  width: 105px;
+  width: 150px;
+  cursor: pointer;
 }
 
-.hero-container {
-  height: 80%;
+.nav-btn {
+  border: 0;
+  background: #c22c28;
+  padding: 8px 20px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+/* Hero items styling  */
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  margin-top: 100px;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+  line-height: 70px;
+  font-weight: 600;
+  max-width: 650px;
+}
+
+.hero-content h3 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.email-signup {
+  background: white;
+  border-radius: 4px;
   display: flex;
-  justify-content: space-between;
-  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  overflow: hidden;
+}
+
+.email-signup input {
+  flex: 1;
+  margin-left: 20px;
+  border: 0;
+  outline: 0;
+}
+
+.email-signup button {
+  font-size: 16px;
+  padding: 15px 30px;
 }

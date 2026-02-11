@@ -3,40 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./style.css"/>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-<title>Netflix SA Clone</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Netflix SA Clone</title>
   </head>
 
   <body>
-    <!-- NAVIGATION -->
-    <header class="hero-wrapper">
-      <nav class="navbar">
-        <img src="./assets/Netflix.svg" alt="Netflix logo" class="logo" />
-        <button class="nav-btn">Sign Up</button>
+    <!-- HERO Banner -->
+    <div class="header">
+      <!-- Navigation Menu  -->
+      <nav>
+        <img src="./assets/Netflix.svg" alt="Netflix Logo" class="logo" />
+        <button class="nav-btn">Sign In</button>
       </nav>
-      <!-- HERO SECTION  -->
-    <section class="hero-container">
-      <h1 class="hero-title">
-        Unlimited movies, TV <br />
-        shows, and more
-      </h1>
-      <h3 class="hero-subtitle">Starts at R 59. Cancel anytime.</h3>
-      <!-- Get Started Form -->
-      <form action="sign-up-form">
-          <p class="form-cta">
-            Ready to watch? Enter your email to create or restart your
-            membership.
-          </p>
-      <div class="get-started-form">
-        <input type="text" id="email" placeholder="Email address"/>
-          <button class="form-btn">Get Started ></button>
+      <!-- Hero Content  -->
+      <div class="hero-content">
+        <h1>Unlimited movies, TV <br />shows, and more</h1>
+        <h3>Starts at R 59. Cancel anytime.</h3>
+        <p>
+          Ready to watch? Enter your email to create or restart your membership.
+        </p>
+        <!-- Hero Email Form  -->
+        <form class="email-signup">
+          <input type="email" placeholder="Email address" required />
+          <button type="submit">Get Started ></button>
         </form>
       </div>
-    </header>
-    </section>
+    </div>
 
     <main></main>
     <footer></footer>
