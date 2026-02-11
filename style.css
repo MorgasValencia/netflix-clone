@@ -15,4 +15,28 @@ button {
   color: white;
 }
 
+.hero-wrapper {
+  height: 100vh;
+}
+
 /* Navigation Styling */
+.navbar {
+  height: 45px;
+  margin: 0 45px;
+  padding-top: 45px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 20%;
+}
+
+.logo {
+  width: 105px;
+}
+
+.hero-container {
+  height: 80%;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
