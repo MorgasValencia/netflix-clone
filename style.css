@@ -242,3 +242,42 @@ detals [open] .icon {
   font-weight: 300;
   transition: transform 0.2s ease;
 }
+
+/* Footer Styles  */
+footer {
+  max-width: 1000px;
+  margin: 100px auto 40px;
+  padding: 0 45px;
+  color: #737373;
+}
+
+.footer-contact {
+  margin-bottom: 30px;
+}
+
+.footer-contact a {
+  color: #737373;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px 20px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+.footer-links li a {
+  color: #b3b3b3;
+  font-size: 13px;
+}
+
+.footer-links li a:hover {
+  color: #b3b3b3;
+}
+
+.footer-country {
+  font-size: 14px;
+  margin-top: 20px;
+}
