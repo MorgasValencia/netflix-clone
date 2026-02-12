@@ -76,13 +76,11 @@ p {
   font-size: 60px;
   font-weight: 600;
   line-height: 70px;
-  /* margin-bottom: 20px; */
 }
 
 .hero-content h3 {
   font-size: 18px;
   font-weight: 400;
-  /* margin-bottom: 20px; */
 }
 
 /* Email Sign Up Styling  */
@@ -114,7 +112,42 @@ p {
 .email-signup button:hover {
   background-color: rgb(194, 44, 40);
 }
+
 /* Curved  Halo Effect  */
+.curve-in {
+  height: 80px;
+  width: 130vw;
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    to right,
+    black,
+    #bc1760,
+    #e50914,
+    #bc1760,
+    black
+  );
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+  z-index: 2;
+}
+
+.curve-out {
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(
+    ellipse at 50% 0%,
+    rgb(23, 23, 61) 20%,
+    black 50%
+  );
+  position: absolute;
+  top: 4px;
+  left: 0;
+  border-top-left-radius: 50%;
+  border-top-right-radius: 50%;
+}
 
 /* Trending Now Carousel  */
 .trending-now {
