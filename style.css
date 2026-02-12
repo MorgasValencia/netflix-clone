@@ -180,3 +180,24 @@ p {
   z-index: 2;
   pointer-events: none;
 }
+/* Faq Section  */
+.faq {
+  padding: 50px;
+  text-align: center;
+}
+
+.faq h2 {
+  font-size: 40px;
+  margin-bottom: 30px;
+}
+
+/* FAQ Container Style  */
+faq-item {
+  background: #2d2d2d;
+  margin-bottom: 10px;
+  width: 100%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
